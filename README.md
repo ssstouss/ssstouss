@@ -8,7 +8,7 @@ I work primarily with Python, TypeScript, React, FastAPI, Flask, PostgreSQL, Red
 
 - [NewEd](https://new-ed.org) - FastAPI learning platform with subject courses, a React/TypeScript language player, Redis-backed pronunciation audio, reviewed content jobs, and interactive Three.js lessons.
 - [Garments Parliament](https://garmentsparliament.com) - Flask commerce platform with PostgreSQL-backed catalog jobs, RabbitMQ/Celery workers, Redis rate limits, and a human-reviewed AI catalog workflow.
-- [Six-Max Decision Analysis Engine](https://github.com/ssstouss/sixmax-engine) - Rust CLI and loopback HTTP service with a bounded solver worker, SQLite request fingerprints, explicit limits, and regression coverage.
+- [Six-Max Decision Engine](https://github.com/ssstouss/sixmax-engine) - Rust CLI and loopback HTTP service with a bounded worker, SQLite request fingerprints, explicit limits, and regression coverage.
 - [KDE Plasma Pinterest Widget](https://github.com/ssstouss/plasma-pinterest-widget) - Open-source QML widget published through the KDE Store.
 
 ## What I can help with
