@@ -1,0 +1,27 @@
+# Lev Voinov
+
+Full-stack engineer building web products from data model and API to React interfaces, background processing, and production deployment.
+
+I work primarily with Python, TypeScript, React, FastAPI, Flask, PostgreSQL, Redis, RabbitMQ/Celery, Docker, and Linux. I enjoy work where product decisions and engineering details have to meet: reliable workflows, practical integrations, reviewable AI features, and interfaces that make complex systems easier to use.
+
+## Selected work
+
+- [NewEd](https://new-ed.org) - FastAPI learning platform with subject courses, a React/TypeScript language player, Redis-backed pronunciation audio, reviewed content jobs, and interactive Three.js lessons.
+- [Garments Parliament](https://garmentsparliament.com) - Flask commerce platform with PostgreSQL-backed catalog jobs, RabbitMQ/Celery workers, Redis rate limits, and a human-reviewed AI catalog workflow.
+- [Six-Max Decision Analysis Engine](https://github.com/ssstouss/sixmax-engine) - Rust CLI and loopback HTTP service with a bounded solver worker, SQLite request fingerprints, explicit limits, and regression coverage.
+- [KDE Plasma Pinterest Widget](https://github.com/ssstouss/plasma-pinterest-widget) - Open-source QML widget published through the KDE Store.
+
+## What I can help with
+
+- End-to-end product features: Python APIs, React/TypeScript UI, authentication, billing and third-party integrations.
+- Background systems: durable jobs, Celery/RabbitMQ, retries, idempotency, operational visibility, and review workflows.
+- Product performance and operations: PostgreSQL, Redis, Docker, Linux, Nginx, and deployment.
+- AI features with clear boundaries: validation, human review, and traceable output instead of silent automation.
+
+## Contact
+
+- Portfolio: [ssstouss.com](https://ssstouss.com)
+- Email: [me@ssstouss.com](mailto:me@ssstouss.com)
+- Resume: [view PDF](https://ssstouss.com/static/portfolio/resume-20261215-r8/Lev-Voinov-Resume.pdf)
+
+Available for full-time full-stack roles, focused contracts, and product sprints.
