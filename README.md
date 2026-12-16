@@ -7,7 +7,7 @@ I work primarily with Python, TypeScript, React, FastAPI, Flask, PostgreSQL, Red
 ## Selected work
 
 - [reviewed-imports](https://github.com/ssstouss/reviewed-imports) - Public reference project: FastAPI, PostgreSQL transactional outbox, Celery workers, Redis budgets, and a React/TypeScript review queue with optimistic concurrency. Tests and docker-compose CI included.
-- [Six-Max Decision Engine](https://github.com/ssstouss/sixmax-engine) - Rust CLI and loopback HTTP service with a bounded worker, SQLite request fingerprints, explicit limits, and regression coverage.
+- [Six-Max GTO Engine](https://github.com/ssstouss/sixmax-engine) - Rust CLI and loopback HTTP API with a bounded worker, SQLite request fingerprints, explicit limits, and regression coverage.
 - [KDE Plasma Pinterest Widget](https://github.com/ssstouss/plasma-pinterest-widget) - Open-source QML widget published through the KDE Store.
 
 Team products (small teams, code is private):
