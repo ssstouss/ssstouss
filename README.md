@@ -29,6 +29,6 @@ Employment (full-time, in-house engineering teams; code is private):
 
 - Portfolio: [ssstouss.com](https://ssstouss.com)
 - Email: [me@ssstouss.com](mailto:me@ssstouss.com)
-- Resume: [view PDF](https://ssstouss.com/static/portfolio/resume-20261218-r22/Lev-Voinov-Resume.pdf)
+- Resume: [view PDF](https://ssstouss.com/static/portfolio/resume-20261218-r23/Lev-Voinov-Resume.pdf)
 
 Available for full-time full-stack roles, focused contracts, and product sprints.
