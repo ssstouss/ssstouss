@@ -12,11 +12,11 @@ I work primarily with Python, TypeScript, React, FastAPI, Flask, PostgreSQL, Red
 - [Six-Max GTO Engine](https://github.com/ssstouss/sixmax-engine) - Rust CLI and loopback HTTP API with a bounded worker, SQLite request fingerprints, explicit limits, and regression coverage.
 - [KDE Plasma Pinterest Widget](https://github.com/ssstouss/plasma-pinterest-widget) - Open-source QML widget published through the KDE Store.
 
-Team products (small teams, code is private):
+Employment (full-time, in-house engineering teams; code is private):
 
-- Get Robo VPN - one of about six engineers; FastAPI backend, Telegram bot, billing service, and React frontend.
-- [NewEd](https://new-ed.org) - FastAPI learning platform with subject courses, a React/TypeScript language player, Redis-backed pronunciation audio, reviewed content jobs, and interactive Three.js lessons.
-- [Garments Parliament](https://garmentsparliament.com) - Flask commerce platform with PostgreSQL-backed catalog jobs, RabbitMQ/Celery workers, Redis rate limits, and a human-reviewed AI catalog workflow.
+- Get Robo VPN (Oct 2025 - Aug 2026) - FastAPI backend, Telegram bot, billing service, and React frontend.
+- [Garments Parliament](https://garmentsparliament.com) (2024 - Sep 2025) - Flask commerce platform with PostgreSQL-backed catalog jobs, RabbitMQ/Celery workers, Redis rate limits, and a human-reviewed AI catalog workflow.
+- [NewEd](https://new-ed.org) (2022 - 2024) - FastAPI learning platform with subject courses, a React/TypeScript language player, Redis-backed pronunciation audio, reviewed content jobs, and interactive Three.js lessons.
 
 ## What I can help with
 
@@ -29,6 +29,6 @@ Team products (small teams, code is private):
 
 - Portfolio: [ssstouss.com](https://ssstouss.com)
 - Email: [me@ssstouss.com](mailto:me@ssstouss.com)
-- Resume: [view PDF](https://ssstouss.com/static/portfolio/resume-20261217-r17/Lev-Voinov-Resume.pdf)
+- Resume: [view PDF](https://ssstouss.com/static/portfolio/resume-20261218-r19/Lev-Voinov-Resume.pdf)
 
 Available for full-time full-stack roles, focused contracts, and product sprints.
