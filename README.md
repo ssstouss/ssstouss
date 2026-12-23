@@ -8,7 +8,6 @@ I work primarily with Python, TypeScript, React, FastAPI, Flask, PostgreSQL, Red
 
 - [reviewed-imports](https://github.com/ssstouss/reviewed-imports) - Public reference project: FastAPI, PostgreSQL transactional outbox, Celery workers, Redis budgets, and a React/TypeScript review queue with optimistic concurrency. Tests and docker-compose CI included.
 - [lesson-tasks](https://github.com/ssstouss/lesson-tasks) - TypeScript rebuild of NewEd's interactive lesson tasks: answer keys derived from the lesson markup, a guide character whose animations can never block progress, and a glTF tool for stretched IK limbs. 20 tests and a [live demo](https://ssstouss.github.io/lesson-tasks/).
-- [small-server-ops](https://github.com/ssstouss/small-server-ops) - How I run four web apps on one small VPS: deploys that fail unless the public health check answers, health endpoints that report data, outside-in uptime alerts as GitHub issues, table backups before manual changes, and five incident write-ups.
 - [Six-Max GTO Engine](https://github.com/ssstouss/sixmax-engine) - Rust CLI and loopback HTTP API with a bounded worker, SQLite request fingerprints, explicit limits, and regression coverage.
 - [KDE Plasma Pinterest Widget](https://github.com/ssstouss/plasma-pinterest-widget) - Open-source QML widget published through the KDE Store.
 
